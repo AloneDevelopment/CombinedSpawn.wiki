@@ -16,14 +16,10 @@ Deaths:
   Types:
     DEFAULT:
       Messages:
-        - "%player_name% said \"ALLAHU AKBAR!\""
-        - "%player_name% left the lobby on the 9th of September"
-        - "%player_name% left the game on the 9th of September"
-        - "%player_name% left the chat on the 9th of September"
-        - "%player_name% was in Hiroshima on the 6th of August, 1945"
-        - "%player_name% joined ISIS"
-        - "%player_name% joined Al-Qaeda"
-        - "%player_name% started singing \"Here Comes the Sun\""
+        - ""
+        - ""
+        - ""
+        - ""
       Private_Message: "Unfortunately you died and lost $100"
       Money_Penalty: 100
       Level_Penalty: 5
@@ -39,10 +35,10 @@ Deaths:
       Keep_Levels: true
     FALL:
       Messages:
-        - "%player_name% committed seppuku"
-        - "%player_name% became a furry"
-        - "%player_name% wanted to identify as an attack helicopter"
-        - "%player_name%'s Discord kitten left"
+        - ""
+        - ""
+        - ""
+        - ""
       Private_Message: "Unfortunately you died and lost $300"
       Money_Penalty: 300
       Level_Penalty: 5

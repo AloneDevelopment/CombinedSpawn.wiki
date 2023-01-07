@@ -1,11 +1,11 @@
 **Combined Spawn is an all-in-one Spawn plugin made to manage numerous components of your player's experience through a 100% customisable configuration.**
 
-### Features include:
+## Features include:
 
-## Death System:
+### Death System:
 The death system implemented into CombinedSpawn allows users to customise what happens when a player dies on the server. These features include death messages, private death messages, death titles, respawn cooldowns; money, level, exp consequences; and settings like "keep inventory".
 
-`Deaths:
+```Deaths:
   Gamemode_Before_Respawn: SPECTATOR
   Gamemode_After_Respawn: SURVIVAL
   Enable_Respawn_Countdown_Titles: true
@@ -54,7 +54,7 @@ The death system implemented into CombinedSpawn allows users to customise what h
         FadeOut: 5
       Respawn_Cooldown: 10
       Keep_Inventory: true
-      Keep_Levels: true`
+      Keep_Levels: true```
 
 Other Death Types Include:
 - WITHER
